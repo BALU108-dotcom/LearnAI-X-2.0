@@ -1,3 +1,4 @@
+
 fastapi==0.115.12
 uvicorn[standard]==0.34.2
 SQLAlchemy==2.0.40
@@ -8,4 +9,4 @@ bcrypt==3.2.2
 pydantic[email]==2.11.4
 python-dotenv==1.1.0
 openai==1.78.1
-psycopg[binary]>=3.2,<4
+python-multipart==0.0.20
